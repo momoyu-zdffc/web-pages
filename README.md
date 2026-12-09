@@ -6,7 +6,7 @@
 
 | 项目 | 目录 | 发布后的访问地址 |
 | --- | --- | --- |
-| 百元纸钞树 | [money-tree](money-tree/) | https://momoyu-zdffc.github.io/web-pages/money-tree/ |
+| Hello Kitty 圣诞树 | [money-tree](money-tree/) | https://momoyu-zdffc.github.io/web-pages/money-tree/ |
 
 站点首页（启用 Pages 后）：https://momoyu-zdffc.github.io/web-pages/
 
@@ -16,7 +16,7 @@
 index.html          # 网页导航入口
 .nojekyll           # 静态文件直接发布
 README.md           # 项目总目录和维护说明
-money-tree/         # 百元纸钞树
+money-tree/         # Hello Kitty 圣诞树
   index.html
   README.md
   LICENSE
